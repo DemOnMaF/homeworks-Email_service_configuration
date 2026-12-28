@@ -1,0 +1,5 @@
+cat > terraform.tfvars.example <<'EOF'
+folder_id = "b1gfvhus9abcgihdb0hf"
+zone      = "ru-central1-a"
+image_id  = "<ubuntu-2404-image-id>"
+EOF
